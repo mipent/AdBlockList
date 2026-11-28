@@ -24,6 +24,8 @@
 @@||iadsdk.apple.com^$important
 @@||fmipmobile.fe2.apple-dns.net^$important
 @@||apple-dns.net^$important
+@@||apple.news^$important
+@@||internxt.com^$important
 @@||fmipmobile.fe2.apple-dns.net^$important
 @@||pentzok.de^$important
 @@||mpzeh.net^$important
